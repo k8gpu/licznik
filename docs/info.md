@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Prosta implementacja licznika 
 
 ## How to test
 
-Explain how to use your project
+licznik do 16 oraz dzielnik 
 
 ## External hardware
 
